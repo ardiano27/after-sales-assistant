@@ -1,0 +1,476 @@
+================================================================================
+FILE: Product_Manual_SmartHub_X2__PRD-MAN-210.pdf PAGES: 6
+
+--- PAGE 1 ---
+PRD-MAN-210  |  SIMULATED DATA - FOR TRAINING ONLY
+PRD-MAN-210  -  Page 1 of 6
+SmartHub X2 Home Gateway - Product Manual
+Installation, operation and technical specifications
+Document code: PRD-MAN-210    |    Version: 1.0    |    SIMULATED DATA - FOR TRAINING ONLY
+1. PRODUCT DESCRIPTION AND BOX CONTENTS
+1.1 What the SmartHub X2 is
+The SmartHub X2 is a home network gateway that combines a Wi-Fi 6 router, a 4-port Ethernet switch and a
+smart-home hub in one enclosure. It connects to the internet through the WAN port and manages up to 64 smart-
+home devices over the 2.4 GHz band.
+1.2 Box contents
+Item Quantity
+SmartHub X2 gateway 1
+12 V / 2 A power adapter 1
+Ethernet cable, 1.5 m 1
+Quick start card 1
+Wall mounting screws and anchors 1 set
+1.3 Model variants
+ SH-X2-100: single-band 2.4 GHz, 2 Ethernet ports.
+ SH-X2-200: dual-band 2.4 / 5 GHz, 4 Ethernet ports, smart-home hub enabled. This is the variant described in
+the rest of this manual.
+ SH-X2-300: dual-band with a built-in 4G modem. Not covered by this manual.
+If your box contains a 4G modem, you have the SH-X2-300 variant: use the separate SH-X2-300 manual.
+
+--- PAGE 2 ---
+PRD-MAN-210  |  SIMULATED DATA - FOR TRAINING ONLY
+PRD-MAN-210  -  Page 2 of 6
+2. INSTALLATION AND INDICATOR BEHAVIOUR
+2.1 Installation steps
+1. Place the gateway at least 1 m above the floor and away from metal cabinets.
+2. Connect the power adapter to the DC 12 V input, then to the wall socket.
+3. Connect the internet cable to the blue WAN port until it clicks.
+4. Wait for the status LED to become solid white (up to 3 minutes on first start).
+5. Open the SmartHub app, select Add device and scan the QR code under the gateway.
+2.2 Status LED meanings
+LED state Meaning Action
+Solid white Connected to internet, ready None
+Blinking white Starting up or pairing mode Wait up to 3 minutes
+Solid amber No internet connection Check the WAN cable and the provider
+modem
+Blinking amber Firmware update in progress Do not power off; wait up to 10 minutes
+Solid red Hardware fault detected Restart once; if red returns, open a
+service ticket
+Off No power Check the adapter and the wall socket
+2.3 Reset
+A short press of the reset button (less than 3 seconds) restarts the gateway. A long press (10 seconds, until the
+LED blinks amber) restores factory settings and deletes all paired devices and network settings. Wi-Fi names and
+passwords are lost.
+
+--- PAGE 3 ---
+PRD-MAN-210  |  SIMULATED DATA - FOR TRAINING ONLY
+PRD-MAN-210  -  Page 3 of 6
+3. TECHNICAL SPECIFICATIONS AND CARE
+3.1 Specifications (SH-X2-200)
+Parameter Value
+Wi-Fi standard 802.11ax (Wi-Fi 6), dual band
+Maximum wireless speed 1201 Mbps on 5 GHz, 574 Mbps on 2.4 GHz
+Ethernet ports 1 WAN + 4 LAN, 10/100/1000 Mbps
+Smart-home protocol Zigbee 3.0, Bluetooth Low Energy 5.0
+Maximum smart devices 64
+Power input 12 V DC, 2 A
+Typical power consumption 9 W
+Operating temperature 0 to 40 degrees Celsius
+Dimensions 180 x 130 x 35 mm
+Weight 420 g
+3.2 Care and environment
+ Clean with a dry cloth only; liquids may enter the ventilation slots.
+ Do not block the ventilation slots; keep 5 cm clearance on all sides.
+ Do not install in bathrooms or outdoors.
+3.3 Firmware
+Firmware updates are downloaded automatically at night. The current production firmware is version 3.4.1.
+Downgrading the firmware is not supported and voids the warranty if it is done outside the service centre.
+
+--- PAGE 4 ---
+PRD-MAN-210  |  SIMULATED DATA - FOR TRAINING ONLY
+PRD-MAN-210  -  Page 4 of 6
+4. PORTS, CONNECTORS AND CABLING
+4.1 Port layout
+Port Type Function Cable
+WAN RJ45 1 Gbit/s Internet uplink to the
+operator modem
+Cat 5e or better, shielded
+LAN 1-4 RJ45 1 Gbit/s Wired clients; LAN 1 is the
+preferred port for a TV set-
+top box
+Cat 5e or better
+USB-A USB 2.0, 5 V 1 A Light storage for firmware
+updates only, no media server
+USB 2.0 cable, max 32 GB
+FAT32
+DC IN 5.5 x 2.1 mm barrel 12 V / 2 A power adapter Original adapter only
+Reset Recessed button Press 5 s: restart; press 15 s:
+factory reset
+Paper clip
+WPS Push button WPS pairing window of 120 s -
+4.2 Cabling rules
+ Keep the WAN cable away from mains cables by at least 20 cm.
+ Do not use a cable longer than 90 m on any Ethernet port; link speed drops to 100 Mbit/s.
+ Do not connect LAN 4 to another router acting as a DHCP server: two DHCP servers break the network. Use
+the WAN port for a cascade.
+ The USB port supplies 1 A only; connecting a hard disk that draws 2 A causes random reboots.
+4.3 Cable diagnostics
+If a wired client negotiates 100 Mbit/s instead of 1 Gbit/s, the usual cause is a damaged pair in the cable (test with
+a cable tester) or a wall socket wired for telephony.
+
+--- PAGE 5 ---
+PRD-MAN-210  |  SIMULATED DATA - FOR TRAINING ONLY
+PRD-MAN-210  -  Page 5 of 6
+5. LED BEHAVIOUR AND DIAGNOSTICS
+5.1 Front LEDs
+LED State Meaning
+Power Off No power; check the adapter and the
+wall socket
+Power Solid green Normal operation
+Internet Solid white WAN link up and DHCP lease obtained
+Internet Blinking white WAN link up, no lease; check the
+operator modem
+Internet Red No WAN link; cable or modem fault
+Wi-Fi Solid blue 2.4 GHz radio active
+Wi-Fi Solid cyan Both radios active
+Wi-Fi Blinking WPS pairing in progress
+LAN 1-4 Green / amber 1 Gbit/s / 100 Mbit/s link, blinking on
+traffic
+5.2 Blink codes after a failed firmware update
+ Three short red blinks, pause, repeated: firmware image corrupted, recovery mode active.
+ Five short red blinks: the update file signature is invalid; the previous firmware is kept.
+ Continuous fast red blinking: overheating; switch off for 15 minutes and check the ventilation.
+5.3 Diagnostic page
+Open the web interface, page System > Diagnostics to read WAN address, firmware version, temperature and the
+list of connected smart-home devices. A temperature above 70 C is a P2 fault.
+
+--- PAGE 6 ---
+PRD-MAN-210  |  SIMULATED DATA - FOR TRAINING ONLY
+PRD-MAN-210  -  Page 6 of 6
+6. ACCESSORIES AND COMPATIBILITY
+6.1 Supported accessories
+Accessory Compatible models Note
+Smart plug SP-1 All SH-X2 variants 2.4 GHz only
+Door sensor DS-2 All SH-X2 variants Battery CR2450, 18 months
+Wi-Fi extender EX-5 SH-X2-200 and SH-X2-300 Mesh mode needs firmware 3.2 or later
+Wall mount kit WM-2 All SH-X2 variants Anchors included
+Outdoor camera CAM-4 SH-X2-300 only Needs the 4G variant as NVR
+6.2 Third-party devices
+ Zigbee 3.0 devices pair directly, up to 64 devices in total with the built-in hub.
+ Devices that need a vendor bridge (for example a proprietary camera hub) are not supported.
+ Bluetooth devices cannot be paired: the gateway has no Bluetooth radio.
+6.3 Replacement parts
+Part Order code Note
+Power adapter 12 V 2 A ADP-12V2A Supplied with the gateway
+Ethernet cable 1.5 m CBL-ETH15 Cat 5e shielded
+Wall mount kit WM-2 Screws and anchors
+Rubber feet, set of 4 FEET-4 Self-adhesive
+================================================================================
+FILE: Troubleshooting_Guide_and_FAQ__FAQ-TS-212.pdf PAGES: 6
+
+--- PAGE 1 ---
+FAQ-TS-212  |  SIMULATED DATA - FOR TRAINING ONLY
+FAQ-TS-212  -  Page 1 of 6
+Troubleshooting Guide and FAQ
+Error codes, first-line checks and answers to frequent questions
+Document code: FAQ-TS-212    |    Version: 1.0    |    SIMULATED DATA - FOR TRAINING ONLY
+1. ERROR CODES
+1.1 Reading an error code
+When the gateway detects a problem it blinks the status LED in a pattern and writes the error code in the app
+event log. Always read the code before contacting support: the code decides the correct first-line action.
+Code Meaning First-line action
+E-01 No WAN link Check the internet cable and the
+provider modem; try another cable
+E-02 DNS resolution failed Restart the gateway; if the error returns,
+check the provider settings
+E-03 Wi-Fi channel interference Change the channel in the app (2.4 GHz:
+use 1, 6 or 11)
+E-04 Overheating Move the gateway to a ventilated place
+and wait 20 minutes
+E-05 Firmware update failed Restart and retry; if it fails twice, open a
+P2 ticket
+E-06 Smart-home pairing limit reached Remove unused devices; the limit is 64
+E-07 Hardware self-test failure Restart once; if the code returns, open a
+P1 ticket
+Error codes E-01 to E-03 are usually configuration or environment problems and are not covered by the warranty as
+hardware faults.
+
+--- PAGE 2 ---
+FAQ-TS-212  |  SIMULATED DATA - FOR TRAINING ONLY
+FAQ-TS-212  -  Page 2 of 6
+2. SYMPTOM-BASED TROUBLESHOOTING
+2.1 No internet connection in the whole home
+1. Check that the status LED is solid white or solid amber (see the product manual, section 2.2).
+2. Power-cycle the provider modem first, wait 60 seconds, then power-cycle the gateway.
+3. Test the internet with a computer connected by Ethernet cable to a LAN port.
+4. If the Ethernet test works but Wi-Fi does not, the problem is wireless configuration, not the WAN.
+2.2 Slow Wi-Fi in one room
+ Use the 5 GHz band for devices close to the gateway and 2.4 GHz for distant devices.
+ Place the gateway centrally and above furniture level.
+ Change the 2.4 GHz channel to 1, 6 or 11 to avoid interference.
+ A Wi-Fi extender is recommended above 80 square metres with more than two walls.
+2.3 A smart device will not pair
+ Confirm the device uses Zigbee 3.0 or Bluetooth Low Energy 5.0.
+ Pair within 3 metres of the gateway.
+ Check the pairing limit: 64 devices maximum for the SH-X2-200.
+ Factory-reset the smart device, not the gateway.
+
+--- PAGE 3 ---
+FAQ-TS-212  |  SIMULATED DATA - FOR TRAINING ONLY
+FAQ-TS-212  -  Page 3 of 6
+3. FREQUENTLY ASKED QUESTIONS
+3.1 Installation and use
+ Q: Can I use the gateway with another power adapter? A: Only a 12 V DC, 2 A adapter with a 5.5 mm barrel
+connector; an incorrect adapter voids the warranty.
+ Q: Can the SH-X2-200 be used as a Wi-Fi extender? A: No, it works as the main gateway or as a wired access
+point via a LAN port.
+ Q: How many devices can watch 4K video at the same time? A: Up to 3 devices on the 5 GHz band.
+ Q: Does the gateway work without an internet provider subscription? A: No, the WAN link is required.
+3.2 Service questions
+ Q: Do I need the original box to return a product for repair? A: No, but the product must be shipped in
+protective packaging.
+ Q: Is the prepaid return label free? A: Yes, for P1 and P2 faults that are covered by the warranty.
+ Q: How long is a repair? A: Diagnosis within 3 working days, then repair or replacement within 5 working
+days.
+ Q: Can I repair the product myself? A: No, opening the enclosure voids the warranty.
+3.3 Contact
+Support is available Monday to Friday, 08:00 to 18:00, by ticket in the customer portal. The portal is the official
+channel; telephone support is reserved for P1 incidents of business customers.
+All product names, prices, phone extensions and error codes in this guide are simulated for training.
+
+--- PAGE 4 ---
+FAQ-TS-212  |  SIMULATED DATA - FOR TRAINING ONLY
+FAQ-TS-212  -  Page 4 of 6
+4. ERROR CODES E-08 TO E-12
+4.1 Additional codes
+Code Meaning Customer action Escalate
+E-08 Firmware update failed:
+image rejected
+Retry the update over a wired
+connection, keep power on
+Yes, after 2 failures
+E-09 Storage device not supported Use a FAT32 device of 32 GB
+or less
+No
+E-10 Too many DHCP clients Reduce the number of wired
+devices to 4
+No
+E-11 Overheating detected Switch off for 15 minutes,
+improve ventilation
+Yes, if the code returns within
+1 hour
+E-12 Mesh link lost with the
+extender
+Move the extender within 10
+m and re-pair
+Yes, if the extender is in
+warranty
+4.2 Codes shown only in the log
+Codes L-01 to L-06 appear in the diagnostic log and are not shown to customers. The most frequent one is L-03
+(WAN DHCP timeout), which almost always comes from the operator modem rather than from the gateway.
+
+--- PAGE 5 ---
+FAQ-TS-212  |  SIMULATED DATA - FOR TRAINING ONLY
+FAQ-TS-212  -  Page 5 of 6
+5. NETWORK AND SMART-HOME SETUP FAQ
+5.1 Which Wi-Fi band should the customer use?
+Enable band steering and let the gateway choose. Devices that only support 2.4 GHz, such as smart plugs and
+door sensors, must stay on the 2.4 GHz network; do not disable band steering to force a single band unless a
+device fails to connect.
+5.2 How many smart-home devices can be paired?
+ 64 devices in total with the built-in Zigbee 3.0 hub (E-06 above that limit).
+ Devices that report a battery level below 10 percent often drop off the network; replace the battery before
+declaring a pairing fault.
+ A factory reset removes all pairings and they must be redone one by one.
+5.3 The customer moved to a new flat
+1. Keep the same SSID and password so paired devices reconnect without configuration.
+2. Connect the WAN port to the new operator modem and wait 2 minutes for the lease.
+3. If the operator uses a different IP range, release and renew the WAN lease from the diagnostic page.
+4. Smart-home devices that stop responding are usually out of range: re-pair them after the extender is in
+place.
+5.4 Guests complain about slow Wi-Fi
+Check the channel occupancy on the diagnostic page; above 70 percent occupancy on both 2.4 GHz channels 1
+and 6, the gateway should be moved away from the operator modem and the neighbouring access points.
+
+--- PAGE 6 ---
+FAQ-TS-212  |  SIMULATED DATA - FOR TRAINING ONLY
+FAQ-TS-212  -  Page 6 of 6
+6. SUPPORT CHANNELS AND SERVICE LEVELS
+6.1 Channels
+Channel Hours Suitable for First response
+Telephone 08:00-18:00, Monday to
+Friday
+P1 faults, safety issues Immediate queue, 4 working
+hours to a fix decision
+E-mail 24/7 intake Documents, invoices,
+warranty proofs
+1 working day
+Web form 24/7 intake Non-urgent configuration
+questions
+2 working days
+Chat 09:00-17:00, Monday to
+Friday
+Quick setup questions 30 minutes
+6.2 What the agent must always record
+ Serial number, purchase date and the channel used.
+ The error code shown, or the exact symptom in the customer's words.
+ The troubleshooting steps already tried, and their result.
+ Whether the customer asked for a repair, a replacement or a refund.
+6.3 When to stop and escalate
+Escalate immediately when the customer reports smoke, a burning smell, or liquid inside the unit. In these cases
+the agent must tell the customer to switch the unit off, unplug it and not to open the case, and must open a P1
+ticket.
+================================================================================
+FILE: Warranty_and_Service_Policy__WAR-POL-211.pdf PAGES: 6
+
+--- PAGE 1 ---
+WAR-POL-211  |  SIMULATED DATA - FOR TRAINING ONLY
+WAR-POL-211  -  Page 1 of 6
+Warranty and Service Policy
+Coverage, exclusions, return and repair process
+Document code: WAR-POL-211    |    Version: 1.0    |    SIMULATED DATA - FOR TRAINING ONLY
+1. WARRANTY COVERAGE
+1.1 Standard warranty periods
+Product category Warranty period Starting point
+SmartHub gateway 24 months Date of purchase
+Power adapter and cables 12 months Date of purchase
+Smart sensors and switches 18 months Date of purchase
+Accessories (brackets, antennas) 6 months Date of purchase
+Refurbished products 12 months Date of shipment of the refurbished unit
+1.2 What is covered
+The  warranty  covers  manufacturing  defects  that  appear  during  normal  use:  hardware  failures,  dead  ports,
+battery-free components that stop working, and firmware faults that cannot be resolved by a standard update.
+1.3 Proof of purchase
+A valid proof of purchase is an invoice or a receipt showing the seller name, the purchase date, the model and the
+serial number. A bank statement alone is not accepted. If the proof of purchase is missing, the warranty starts
+from the manufacturing date printed in the serial number instead.
+
+--- PAGE 2 ---
+WAR-POL-211  |  SIMULATED DATA - FOR TRAINING ONLY
+WAR-POL-211  -  Page 2 of 6
+2. EXCLUSIONS AND LIMITATIONS
+2.1 Not covered
+ Physical damage: drops, cracked cases, bent ports, liquid ingress.
+ Damage from an incorrect power adapter or from a power surge without a surge protector.
+ Products with a removed, altered or unreadable serial number.
+ Damage caused by unauthorised repair or by opening the enclosure.
+ Normal wear of consumable parts such as rubber feet and labels.
+ Software problems caused by third-party firmware or by configuration changes.
+2.2 Limits
+The warranty is limited to repair or replacement of the defective product. It does not cover loss of data, loss of
+income, or the cost of installing a replacement device. Replacement units may be refurbished units of the same
+model.
+2.3 Extended warranty
+Customers may buy an extended warranty of 12 additional months within 30 days of purchase. The extension
+applies to the gateway only and costs 12 percent of the purchase price.
+
+--- PAGE 3 ---
+WAR-POL-211  |  SIMULATED DATA - FOR TRAINING ONLY
+WAR-POL-211  -  Page 3 of 6
+3. RETURN, REPAIR AND REFUND PROCESS
+3.1 Free return window
+A product bought online may be returned without a reason within 14 calendar days of delivery, provided that the
+box is complete and the product shows no sign of use. After 14 days, the warranty process applies instead of the
+return process.
+3.2 Repair process
+1. Open a service ticket in the customer portal with the serial number and a description of the fault.
+2. The support agent classifies the ticket as P1, P2 or P3 (see TICKET-PRI below).
+3. For P1 and P2 faults the customer receives a prepaid return label by e-mail within 1 working day.
+4. The customer ships the product in protective packaging; shipping damage caused by poor packaging is not
+covered.
+5. The service centre diagnoses the product within 3 working days of arrival.
+6. If the fault is covered, the product is repaired or replaced and shipped back within 5 working days.
+7. If the fault is not covered, the customer receives a quotation and may accept or refuse it; refusal costs a 15
+EUR inspection fee.
+3.3 Ticket priorities
+Priority Definition First response
+P1 Product completely unusable, safety risk,
+or business customer outage
+4 working hours
+P2 Major function lost but the product is
+partly usable
+1 working day
+P3 Question, cosmetic issue, or feature
+request
+3 working days
+3.4 Refunds
+If the same fault is repaired three times within the warranty period, the customer may request a refund of the
+purchase price. Refunds are paid to the original payment method within 10 working days of approval.
+
+--- PAGE 4 ---
+WAR-POL-211  |  SIMULATED DATA - FOR TRAINING ONLY
+WAR-POL-211  -  Page 4 of 6
+4. EXTENDED WARRANTY AND SERVICE PLANS
+4.1 Plans available at purchase
+Plan Price (EUR) Coverage Conditions
+Standard 0 24 months gateway, 12
+months adapter
+Included with every unit
+Extended 12 19 12 extra months on the
+gateway
+Bought within 30 days of
+purchase
+Extended 24 35 24 extra months on the
+gateway
+Bought within 30 days of
+purchase
+Care+ 49 36 months gateway and
+adapter, 1 accidental damage
+repair
+Registration within 60 days
+4.2 What the plans change
+ An extended plan starts after the standard period ends; the total cover cannot exceed 48 months from
+purchase.
+ Care+ adds one accidental damage repair per year, with a deductible of 25 EUR.
+ Plans are transferable once, with the original invoice and a written request.
+ A plan bought after the standard period expired is not accepted, but the customer may request a paid repair
+instead.
+4.3 Paid repair price list
+Repair Price (EUR) Time
+Diagnosis only 15 3 working days
+Power adapter replacement 12 1 working day
+LAN port repair 28 5 working days
+Case replacement 19 3 working days
+Full board replacement 45 7 working days
+
+--- PAGE 5 ---
+WAR-POL-211  |  SIMULATED DATA - FOR TRAINING ONLY
+WAR-POL-211  -  Page 5 of 6
+5. SPARE PARTS AND REPLACEMENT POLICY
+5.1 Spare part availability
+Spare parts are guaranteed for 6 years after the end of production of a model. When a part is no longer available,
+the customer is offered a refurbished replacement of the same model or a 30 percent discount on the successor
+model.
+Part Availability Replacement policy
+Power adapter In stock Replaced free within warranty, paid after
+Case and front panel In stock Replaced free if the fault is covered
+Main board In stock Replaced unit, same serial family
+Antenna set In stock Replaced free within 24 months
+Wall mount kit In stock Sold as accessory
+5.2 Refurbished units
+ A refurbished unit carries a 6-month warranty, not the remaining standard warranty.
+ The customer is always informed before a refurbished unit is shipped.
+ Refurbished units are shipped with a new power adapter.
+5.3 Return of the faulty unit
+A faulty unit  must  be returned within 14 days after the replacement is delivered. If it  is  not returned, the
+customer is invoiced the price of the replacement unit.
+
+--- PAGE 6 ---
+WAR-POL-211  |  SIMULATED DATA - FOR TRAINING ONLY
+WAR-POL-211  -  Page 6 of 6
+6. ESCALATION, GOODWILL AND REFUND RULES
+6.1 Escalation levels
+Level Owner Trigger Response time
+L1 First-line agent Any new ticket 4 working hours (P1)
+L2 Technical specialist Fault not solved in 2 contacts 1 working day
+L3 Product engineering Repeat fault after a repair, or
+3 tickets on the same serial
+3 working days
+L4 Customer relations Customer complains in
+writing or asks for a refund
+2 working days
+6.2 Goodwill decisions
+ An out-of-warranty repair may be offered free as goodwill when the fault is a known manufacturing defect
+and the unit is less than 36 months old.
+ Goodwill above 40 EUR needs approval from the team leader.
+ Goodwill is never granted twice on the same serial number.
+6.3 Refund and credit
+Case Outcome Approval
+Three repairs of the same fault Full refund of the purchase price Customer relations
+Repair not completed within 15 working
+days
+Refund or free replacement, customer
+choice
+Team leader
+Unit returned within 14 days, unopened Full refund First-line agent
+Unit returned within 14 days, opened Refund minus 10 percent restocking fee Team leader
+Accessory missing from the box Replacement shipped, no return needed First-line agent

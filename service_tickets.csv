@@ -1,0 +1,36 @@
+ticket_id,product,serial_number,purchase_date,error_code,symptom,status,resolution,closed_date
+T-2025-1001,SH-X2-200,SHX2-24-008731,2024-02-11,E-01,No internet after provider change,Closed,Replaced WAN cable,2024-02-13
+T-2025-1002,SH-X2-200,SHX2-24-009112,2024-06-30,E-07,Gateway reboots every 10 minutes,Closed,Hardware replacement under warranty,2024-07-08
+T-2025-1003,SH-X2-100,SHX2-23-004420,2023-03-02,E-03,Wi-Fi drops in the kitchen,Closed,Channel changed to 6,2023-03-05
+T-2025-1004,SH-X2-200,SHX2-24-010003,2024-12-01,E-05,Firmware update loops at 40 percent,Closed,Firmware reflashed in service centre,2025-01-06
+T-2025-1005,SH-X2-200,SHX2-23-001288,2023-01-15,E-04,"Device very hot, Wi-Fi stops in summer",Closed,Customer moved device to open shelf; no hardware fault,2023-07-21
+T-2025-1006,SH-X2-300,SHX2-25-020145,2025-02-20,E-01,4G modem not detected,Open,,
+T-2025-1007,SH-X2-200,SHX2-24-009877,2024-09-09,E-06,Cannot pair 70 smart switches,Closed,Explained 64-device limit; customer removed 8 devices,2024-09-11
+T-2025-1008,SH-X2-200,SHX2-24-010556,2024-11-23,N/A,Cracked case after drop,Closed,Not covered by warranty; quotation refused; 15 EUR inspection fee charged,2024-12-02
+T-2025-1009,Smart sensor SS-10,SS10-25-000311,2025-04-05,N/A,Sensor not discoverable,Closed,"Sensor replaced, 18-month warranty",2025-04-12
+T-2025-1010,SH-X2-200,SHX2-25-021900,2025-05-18,E-02,DNS failures every evening,In progress,Provider DNS suspected; awaiting customer trace,
+T-2025-1011,SH-X2-200,SHX2-24-009340,2024-08-14,,Slow Wi-Fi in the bedroom,Closed,Advised 5 GHz and extender,2024-08-16
+T-2025-1012,SH-X2-100,SHX2-23-005501,2023-07-07,E-07,Dead LAN ports 3 and 4,Closed,Third repair of same fault; refund approved,2025-01-20
+T-2025-1013,SH-X2-200,SHX2-24-011204,2024-03-02,E-03,Cannot connect to the 5 GHz network after a firmware update,Closed,Channel switched to 149; firmware 3.4.1 reinstalled,2025-02-11
+T-2025-1014,SH-X2-100,SHX2-23-007722,2023-05-19,E-01,No internet since the operator changed the modem,Closed,WAN lease renewed; MAC clone enabled,2025-02-14
+T-2025-1015,SH-X2-300,SHX2-25-030115,2025-01-08,E-11,Gateway switches off by itself in the afternoon,Open,,
+T-2025-1016,SH-X2-200,SHX2-24-012877,2024-06-30,E-06,Cannot add the 65th smart device,Closed,Limit explained; customer removed 4 unused plugs,2025-03-03
+T-2025-1017,SH-X2-200,SHX2-22-003310,2022-11-12,,Slow Wi-Fi only in the kitchen,Closed,Out of warranty; advised extender EX-5,2025-03-05
+T-2025-1018,SH-X2-200,SHX2-24-010088,2024-01-25,E-05,Door sensor not detected after battery change,Closed,Sensor re-paired; battery CR2450 replaced,2025-03-12
+T-2025-1019,SH-X2-100,SHX2-23-006014,2023-09-07,E-02,DNS resolution fails on all wired clients,In progress,Operator DNS confirmed faulty; customer asked to set 1.1.1.1,
+T-2025-1020,SH-X2-200,SHX2-24-013401,2024-09-16,,Case cracked after a fall from the shelf,Closed,Physical damage excluded; paid repair 19 EUR,2025-03-20
+T-2025-1021,SH-X2-200,SHX2-25-028844,2025-02-02,E-12,Extender keeps disconnecting from the mesh,Closed,Extender moved 4 m closer; mesh re-paired,2025-03-24
+T-2025-1022,SH-X2-300,SHX2-25-031550,2025-01-21,E-08,Firmware update stops at 60 percent,Closed,Wired update completed on the second attempt,2025-04-01
+T-2025-1023,SH-X2-200,SHX2-23-005830,2023-03-11,E-07,LAN port 2 dead after a thunderstorm,Closed,Out of warranty; paid board replacement 45 EUR,2025-04-08
+T-2025-1024,SH-X2-100,SHX2-22-002198,2022-06-04,E-09,USB disk not recognised,Closed,Disk formatted exFAT; FAT32 required,2025-04-15
+T-2025-1025,SH-X2-200,SHX2-24-014002,2024-10-30,E-04,2.4 GHz devices disappear every evening,Open,,
+T-2025-1026,SH-X2-200,SHX2-25-029003,2025-02-19,,Customer reports a burning smell,Open,,
+T-2025-1027,SH-X2-200,SHX2-24-009777,2024-05-21,E-10,More than 4 wired devices fail to get an address,Closed,Advised a switch behind LAN 1,2025-04-29
+T-2025-1028,SH-X2-100,SHX2-23-006660,2023-11-02,E-01,"Power LED off, no boot",Closed,Adapter replaced under warranty,2025-05-06
+T-2025-1029,SH-X2-200,SHX2-24-010455,2024-02-08,E-03,5 GHz network not visible on an older laptop,Closed,Laptop supports 2.4 GHz only; explained,2025-05-13
+T-2025-1030,SH-X2-300,SHX2-25-032210,2025-03-05,E-11,"Gateway hot to the touch, warning code E-11",In progress,Ventilation checked; replacement unit ordered,
+T-2025-1031,SH-X2-200,SHX2-22-004129,2022-08-17,,Second repair of the WAN port on this serial,Closed,Goodwill refused: already granted once on this serial,2025-05-20
+T-2025-1032,SH-X2-200,SHX2-24-012300,2024-07-14,E-05,Smart plug pairs but does not switch,Closed,Plug firmware updated through the app,2025-05-27
+T-2025-1033,SH-X2-100,SHX2-23-008101,2023-12-18,E-12,Extender not supported: bought with SH-X2-100,Closed,Extender EX-5 needs SH-X2-200; refund of the accessory,2025-06-03
+T-2025-1034,SH-X2-200,SHX2-25-029560,2025-02-28,,Customer asks for the extended 24 plan,Closed,Plan sold within 30 days of purchase,2025-06-10
+T-2025-1035,SH-X2-200,SHX2-24-013004,2024-09-02,E-07,LAN ports 3 and 4 not working after a firmware update,Open,,
