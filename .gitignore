@@ -1,0 +1,23 @@
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+build/
+dist/
+
+# Generated vector index (rebuild with scripts/build_index.py)
+data/chroma/
+data/index_manifest.json
+
+# Temporary files
+*.log
+pytest_output.txt
+screenshots/tmp/

@@ -1,0 +1,19 @@
+# Core runtime
+langchain==1.5.2
+langchain-core==1.8.5
+langchain-openai==1.8.5
+langchain-chroma==1.2.0
+langchain-text-splitters==1.2.0
+chromadb==1.5.9
+openai==3.62.0
+pypdf==7.2.0
+python-dotenv==1.2.4
+streamlit==1.68.0
+
+# Tests
+pytest==9.2.0
+
+# Visual deliverables (optional: only for the .pptx and screenshots)
+python-pptx==1.0.2
+Pillow==13.0.0
+playwright==1.65.3
